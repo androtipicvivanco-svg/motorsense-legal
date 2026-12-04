@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidad · MotorSense</title>
+<style>
+:root{--bg:#fff;--fg:#1b1f2a;--muted:#5b6475;--accent:#1f5eff;--line:#e3e6ee}
+@media (prefers-color-scheme:dark){:root{--bg:#101318;--fg:#e9ecf3;--muted:#a2abbd;--accent:#6f9bff;--line:#262b36}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:1.8rem;margin:0 0 4px}h2{font-size:1.15rem;margin:32px 0 8px}
+p,li{color:var(--fg)}.muted{color:var(--muted)}a{color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<main>
+<h1>Política de privacidad</h1>
+<p class="muted">MotorSense · Vigente desde el 1 de diciembre de 2026</p>
+
+<p>Esta política explica qué datos usa la aplicación MotorSense (Android: <code>cl.motorsense.app</code>; iOS), para qué y cómo puedes controlarlos. Se rige por la ley chilena de protección de datos personales (Ley N.º 19.628 y sus modificaciones, incluida la Ley N.º 21.719).</p>
+
+<h2>1. Responsable</h2>
+<p>El responsable del tratamiento es el desarrollador de MotorSense. Contacto: <a href="mailto:motorsense.app@gmail.com">motorsense.app@gmail.com</a>.</p>
+
+<h2>2. Principio general: tus datos se quedan en tu teléfono</h2>
+<p>MotorSense funciona sin conexión. Tu cuenta, vehículos, patentes, mantenciones, gastos, diagnósticos, conversaciones, informes del escáner y progreso de cursos se guardan <strong>solo en tu dispositivo</strong>. No tenemos una copia en nuestros servidores y no los vendemos ni los compartimos con anunciantes. La app no muestra publicidad ni usa rastreo publicitario.</p>
+
+<h2>3. Datos que salen del dispositivo</h2>
+<table>
+<tr><th>Cuándo</th><th>Qué se envía</th><th>A quién</th><th>Para qué</th></tr>
+<tr><td>Consultas al Mecánico IA (las respuestas desde la base de la app no envían nada)</td><td>Tu pregunta y los mensajes anteriores de esa conversación (hasta 20); marca, modelo, año, motor, combustible y kilometraje del vehículo elegido; las respuestas del diagnóstico o, si consultas un informe del escáner, los códigos de falla, datos en vivo, voltaje de batería y VIN leídos; un identificador anónimo</td><td>Nuestro servidor y el proveedor de inteligencia artificial que lo atiende</td><td>Responder tu consulta y contar tu cupo mensual</td></tr>
+<tr><td>Suscripción Premium</td><td>Datos de la compra y un identificador anónimo de la app</td><td>Google Play o App Store, y RevenueCat (procesador de suscripciones)</td><td>Cobrar, renovar, restaurar y verificar tu plan</td></tr>
+</table>
+<p>No se envían tu nombre, tu contraseña, tu patente ni tu historial de mantenciones. El servidor no guarda el texto de tus consultas: conserva solo el identificador anónimo y cuántas consultas usaste en el mes. Los pagos los procesa la tienda; nunca vemos los datos de tu tarjeta.</p>
+<p>El servidor del Mecánico IA funciona en Oracle Cloud y la respuesta la genera Groq, un proveedor de inteligencia artificial que puede procesar la consulta en servidores fuera de Chile. Groq actúa solo como encargado del tratamiento: no usa tus consultas para entrenar sus modelos, procesa los datos en Estados Unidos y solo puede guardar registros temporales, por hasta 30 días, para resolver fallas o investigar abusos.</p>
+<p>Como en cualquier conexión a internet, nuestro servidor recibe la dirección IP de tu teléfono. La usa solo en memoria para limitar las consultas seguidas y frenar abusos, y no la guarda. RevenueCat, además, recibe datos técnicos básicos del dispositivo y de la app (por ejemplo, sistema operativo, versión de la app y país de la tienda) según su propia <a href="https://www.revenuecat.com/privacy">política de privacidad</a>.</p>
+
+<h2>4. Permisos del teléfono</h2>
+<ul>
+<li><strong>Bluetooth</strong> (y ubicación solo en Android 11 o anterior, porque el sistema lo exige para buscar equipos Bluetooth): para conectar el adaptador OBD del escáner. No usamos ni guardamos tu ubicación.</li>
+<li><strong>Internet</strong>: para el Mecánico IA y las suscripciones.</li>
+</ul>
+
+<h2>5. Seguridad</h2>
+<p>Las comunicaciones con nuestro servidor usan HTTPS. Tu contraseña no se guarda: solo un derivado seguro (PBKDF2), por eso no existe recuperación de contraseña. La base local no está cifrada: protege tu teléfono con bloqueo de pantalla.</p>
+
+<h2>6. Conservación y eliminación</h2>
+<p>Los datos locales permanecen hasta que los borres desde Perfil o desinstales la app. Puedes exportar un respaldo desde Perfil. El contador anónimo de consultas se conserva solo mientras sirva para aplicar el cupo mensual.</p>
+
+<h2>7. Tus derechos</h2>
+<p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición y portabilidad escribiendo a <a href="mailto:motorsense.app@gmail.com">motorsense.app@gmail.com</a>. Como casi todos tus datos están solo en tu teléfono, puedes verlos, corregirlos, exportarlos y borrarlos directamente desde la app.</p>
+
+<h2>8. Menores de edad</h2>
+<p>MotorSense no está dirigida a menores de 14 años y no recopila a sabiendas sus datos.</p>
+
+<h2>9. Cambios</h2>
+<p>Si cambia esta política, publicaremos la nueva versión en esta página con su fecha de vigencia y, si el cambio es importante, te avisaremos en la app.</p>
+</main>
+</body>
+</html>
