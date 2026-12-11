@@ -18,7 +18,7 @@ th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertic
 <body>
 <main>
 <h1>Política de privacidad</h1>
-<p class="muted">MotorSense · Vigente desde el 1 de diciembre de 2026</p>
+<p class="muted">MotorSense · Vigente desde el 1 de diciembre de 2026 · Actualizada el 11 de diciembre de 2026</p>
 
 <p>Esta política explica qué datos usa la aplicación MotorSense (Android: <code>cl.motorsense.app</code>; iOS), para qué y cómo puedes controlarlos. Se rige por la ley chilena de protección de datos personales (Ley N.º 19.628 y sus modificaciones, incluida la Ley N.º 21.719).</p>
 
@@ -32,6 +32,7 @@ th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertic
 <table>
 <tr><th>Cuándo</th><th>Qué se envía</th><th>A quién</th><th>Para qué</th></tr>
 <tr><td>Consultas al Mecánico IA (las respuestas desde la base de la app no envían nada)</td><td>Tu pregunta y los mensajes anteriores de esa conversación (hasta 20); marca, modelo, año, motor, combustible y kilometraje del vehículo elegido; las respuestas del diagnóstico o, si consultas un informe del escáner, los códigos de falla, datos en vivo, voltaje de batería y VIN leídos; un identificador anónimo</td><td>Nuestro servidor y el proveedor de inteligencia artificial que lo atiende</td><td>Responder tu consulta y contar tu cupo mensual</td></tr>
+<tr><td>Escáner OBD, al leer datos en vivo de un vehículo</td><td>Solo el nombre del archivo de datos de esa marca o modelo (por ejemplo, «Subaru-Outback»); no se envían lecturas, códigos, VIN ni datos tuyos</td><td>GitHub Pages (GitHub, Inc.), donde publicamos los datos de vehículos de OBDb</td><td>Descargar las señales propias de ese modelo (se guardan en el teléfono para no volver a pedirlas)</td></tr>
 <tr><td>Suscripción Premium</td><td>Datos de la compra y un identificador anónimo de la app</td><td>Google Play o App Store, y RevenueCat (procesador de suscripciones)</td><td>Cobrar, renovar, restaurar y verificar tu plan</td></tr>
 </table>
 <p>No se envían tu nombre, tu contraseña, tu patente ni tu historial de mantenciones. El servidor no guarda el texto de tus consultas: conserva solo el identificador anónimo y cuántas consultas usaste en el mes. Los pagos los procesa la tienda; nunca vemos los datos de tu tarjeta.</p>
@@ -41,22 +42,25 @@ th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertic
 <h2>4. Permisos del teléfono</h2>
 <ul>
 <li><strong>Bluetooth</strong> (y ubicación solo en Android 11 o anterior, porque el sistema lo exige para buscar equipos Bluetooth): para conectar el adaptador OBD del escáner. No usamos ni guardamos tu ubicación.</li>
-<li><strong>Internet</strong>: para el Mecánico IA y las suscripciones.</li>
+<li><strong>Notificaciones</strong>: para avisarte cuando se acerca una mantención. Los avisos se generan y programan en tu teléfono y no envían datos a ningún servidor.</li>
+<li><strong>Internet</strong>: para el Mecánico IA, las suscripciones y la descarga de datos de vehículos del escáner.</li>
 </ul>
 
-<h2>5. Seguridad</h2>
+<h2>5. Grabaciones y archivos que compartes</h2>
+<p>Las grabaciones de datos en vivo del escáner se guardan como archivos en tu teléfono. Solo salen de él si tú las compartes desde la app; en ese caso las recibe la aplicación o la persona que elijas, y su uso queda sujeto a las condiciones de esa aplicación o persona. Lo mismo vale para el respaldo que copias desde Perfil.</p>
+<h2>6. Seguridad</h2>
 <p>Las comunicaciones con nuestro servidor usan HTTPS. Tu contraseña no se guarda: solo un derivado seguro (PBKDF2), por eso no existe recuperación de contraseña. La base local no está cifrada: protege tu teléfono con bloqueo de pantalla.</p>
 
-<h2>6. Conservación y eliminación</h2>
-<p>Los datos locales permanecen hasta que los borres desde Perfil o desinstales la app. Puedes exportar un respaldo desde Perfil. El contador anónimo de consultas se conserva solo mientras sirva para aplicar el cupo mensual.</p>
+<h2>7. Conservación y eliminación</h2>
+<p>Los datos locales permanecen hasta que los borres o desinstales la app. Para borrar tu cuenta y todos tus datos de una vez, entra a <strong>Perfil › Cuenta, datos y privacidad › Borrar cuenta y datos</strong>; los pasos están también en <a href="borrar-cuenta.html">esta página</a>. Puedes exportar un respaldo desde Perfil. El contador anónimo de consultas se conserva solo mientras sirva para aplicar el cupo mensual y se borra solo después de dos meses. Al descargar datos de vehículos, GitHub recibe la dirección IP de tu teléfono, como en cualquier página web, y la trata según su <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>; MotorSense no recibe esos registros.</p>
 
-<h2>7. Tus derechos</h2>
+<h2>8. Tus derechos</h2>
 <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición y portabilidad escribiendo a <a href="mailto:motorsense.app@gmail.com">motorsense.app@gmail.com</a>. Como casi todos tus datos están solo en tu teléfono, puedes verlos, corregirlos, exportarlos y borrarlos directamente desde la app.</p>
 
-<h2>8. Menores de edad</h2>
+<h2>9. Menores de edad</h2>
 <p>MotorSense no está dirigida a menores de 14 años y no recopila a sabiendas sus datos.</p>
 
-<h2>9. Cambios</h2>
+<h2>10. Cambios</h2>
 <p>Si cambia esta política, publicaremos la nueva versión en esta página con su fecha de vigencia y, si el cambio es importante, te avisaremos en la app.</p>
 </main>
 </body>
