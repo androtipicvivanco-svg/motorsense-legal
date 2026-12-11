@@ -1,0 +1,12 @@
+Datos de vehículos de OBDb (https://github.com/OBDb)
+
+Estos archivos derivan de los "signalsets" del proyecto comunitario OBDb,
+convertidos y traducidos al español para MotorSense.
+
+Licencia: Creative Commons Atribución-CompartirIgual 4.0 Internacional
+(CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+
+Atribución: OBDb contributors, https://github.com/OBDb
+Cambios: se tradujeron los nombres de las señales al español y se
+reorganizó el formato de los archivos. Quien los redistribuya debe mantener
+esta misma licencia.
